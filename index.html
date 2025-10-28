@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wordle Clone</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Wordle Clone</h1>
+    </header>
+
+    <main>
+        <div id="board" aria-label="Game board" role="grid"></div>
+        <div id="message" role="status" aria-live="polite"></div>
+
+        <div id="keyboard" aria-label="On-screen keyboard"></div>
+
+        <section id="controls" aria-label="Game controls and stats">
+            <div class="row buttons">
+                <button id="newGameBtn" class="btn">New Game</button>
+                <button id="resetStatsBtn" class="btn danger">Reset Stats</button>
+            </div>
+            <div id="stats" class="stats">
+                <div class="stat"><span class="label">Current guesses</span><span id="statCurrent">0</span></div>
+                <div class="stat"><span class="label">Games</span><span id="statGames">0</span></div>
+                <div class="stat"><span class="label">Wins</span><span id="statWins">0</span></div>
+                <div class="stat"><span class="label">Streak</span><span id="statStreak">0</span></div>
+                <div class="stat"><span class="label">Best</span><span id="statBest">0</span></div>
+                <div class="stat"><span class="label">Last guesses</span><span id="statLastGuesses">-</span></div>
+                <div class="stat"><span class="label">Avg guesses</span><span id="statAvgGuesses">-</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <small>Built for learning. Not affiliated with Wordle.</small>
+    </footer>
+
+    <script src="script.js" type="module"></script>
+</body>
+
+</html>
